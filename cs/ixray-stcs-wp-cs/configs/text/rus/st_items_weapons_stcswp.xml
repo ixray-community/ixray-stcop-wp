@@ -1504,4 +1504,10 @@
 	<string id="ammo_minigame_name">
 		<text>Патроны для тира</text>
 	</string>
+	<string id="st_wpn_mp443">
+		<text>МР-443 «Грач»</text>
+	</string>
+	<string id="st_wpn_mp443_descr">
+		<text>Российский самозарядный пистолет. Разработан коллективом конструкторов под руководством В. А. Ярыгина. Серийно выпускается Ижевским механическим заводом.</text>
+	</string>
 </string_table>

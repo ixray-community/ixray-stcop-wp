@@ -143,14 +143,14 @@
 	</string>
 <!-- ¿≈ -971 -->
 	<string id="st_wpn_aek971">
-		<text>¿≈ -971</text>
+		<text>AEK-971</text>
 	</string>
 	<string id="st_wpn_aek971_descr">
 		<text>\n%c[255,1,255,255]ï%c[default] Scopes: Kobra EKP-8-02, Kobra EKP-1S-03, 1P78 "Kashtan", 1PN93-1, OKP-7\n \n\n%c[255,1,255,255]ï%c[default] Underbarrel grenade launcher: GP-34\n \n\n%c[255,1,255,255]ï%c[default] Suppressor: TGP-A\n \nThe assault rifle is built on a traditional layout (forward magazine position) and structurally largely mirrors the Kalashnikov assault rifle ó using a rotating bolt and gas-operated reloading mechanism. The assault rifle is chambered for 5.45x39mm cartridges; variants also exist chambered for 5.56mm NATO (AEK-972) and 7.62x39mm (AEK-973).</text>
 	</string>
 <!-- ¿≈ -973 -->
 	<string id="st_wpn_aek973">
-		<text>¿≈ -973</text>
+		<text>AEK-973</text>
 	</string>
 	<string id="st_wpn_aek973_descr">
 		<text>\n%c[255,1,255,255]ï%c[default] Scopes: Kobra EKP-8-02, Kobra EKP-1S-03, 1P78 "Kashtan", 1PN93-1, OKP-7\n \n\n%c[255,1,255,255]ï%c[default] Underbarrel grenade launcher: GP-25\n \n\n%c[255,1,255,255]ï%c[default] Suppressor: TGP-A\n \nThe assault rifle is built on a traditional layout (forward magazine position) and structurally largely mirrors the Kalashnikov assault rifle ó using a rotating bolt and gas-operated reloading mechanism. The assault rifle is chambered for 7.62x39mm cartridges; variants also exist chambered for 5.45x39mm (AEK-971) and 5.56mm NATO (AEK-972).</text>
@@ -213,7 +213,7 @@
 	</string>
 <!-- ¿ -104 -->
 	<string id="st_wpn_ak104">
-		<text>¿ -104</text>
+		<text>AK-104</text>
 	</string>
 	<string id="st_wpn_ak104_descr">
 		<text>\n%c[255,1,255,255]ï%c[default] Scopes: Kobra EKP-8-02, Kobra EKP-1S-03, 1P78 "Kashtan", 1PN93-1, OKP-7\n \n\n%c[255,1,255,255]ï%c[default] Suppressor: TGP-A\n \nThe AK-104/AK-105 are modifications of the AK-103 and AK-74M respectively, with a barrel shortened by 101mm. The intermediate barrel length (between the AK-74M and AKS-74U) allowed the weapon's overall dimensions to be reduced while keeping the gas port in the same position relative to the breech end of the barrel as on the AK-74M, rather than moving it rearward (as on the AKS-74U). This improved parts commonality across the entire "100-series" family.</text>
@@ -1512,5 +1512,23 @@
 <!-- ¬—— ¬ËÌÚÓÂÁ M1 -->
 	<string id="st_wpn_vintorez_m1_descr">
 		<text>\n%c[255,1,255,255]ï%c[default] Scopes: Kobra EKP-8-02, Kobra EKP-1S-03, 1P78 "Kashtan", 1PN93-1, PSO-1M2-01, OKP-7\n \nThe VSS (Vintovka Snayperskaya Spetsialnaya ó Special Sniper Rifle, developed under the "Vintorez" project, a name that has remained in common use) is a suppressed sniper rifle. It was created at TsNII "Tochmash" in Klimovsk in the early 1980s under the leadership of Pyotr Ivanovich Serdyukov. Intended to arm special operations units. Several additional modules are available.</text>
+	</string>
+	<string id="st_wpn_hk417">
+		<text>HK-417</text>
+	</string>
+	<string id="st_wpn_hk417_descr">
+		<text>\n%c[255,1,255,255]ï%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]ï%c[default] Suppressor: AAC 762 SDN-6\n \nThe Heckler &amp; Koch HK417 is a 7.62 mm NATO rifle based on the 5.56 mm HK416. Development began in 2005 in response to reports from coalition troops in Afghanistan and Iraq that the smaller round sometimes lacked range, penetration and stopping power.</text>
+	</string>
+	<string id="st_wpn_hk433">
+		<text>HK-433</text>
+	</string>
+	<string id="st_wpn_hk433_descr">
+		<text>\n%c[255,1,255,255]ï%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \nThe HK433 is a German modular assault rifle from Heckler &amp; Koch. The standard model is chambered in 5.56x45 mm NATO and combines features of the G36 and HK416.</text>
+	</string>
+	<string id="st_wpn_mcx">
+		<text>SIG MCX</text>
+	</string>
+	<string id="st_wpn_mcx_descr">
+		<text>\n%c[255,1,255,255]ï%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]ï%c[default] Underbarrel grenade launcher: M203\n \n\n%c[255,1,255,255]ï%c[default] Suppressor: AAC M4-2000\n \nThe SIG MCX is a family of firearms designed and manufactured by SIG Sauer. Both select-fire and semi-automatic models use a gas system derived from the earlier SIG MPX submachine gun.</text>
 	</string>
 </string_table>

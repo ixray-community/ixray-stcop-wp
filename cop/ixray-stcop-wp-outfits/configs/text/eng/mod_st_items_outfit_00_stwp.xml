@@ -147,4 +147,37 @@
 	<string override="add" id="stalker_medic_outfit_description">
 		<text>Modified Sunrise outfit. It is a combination of two-layer rubberized fabric with Plexiglas lining and built-in body armor. Despite the fact that the vest is penetrated even by a pistol bullet, the suit is very common due to its low cost and wide possibilities for improvement. Equipped with built-in containers for artifacts. It has healing properties.</text>
 	</string>
+	<string id="csky_heavy_outfit_name">
+		<text override="replace">CS-3a body armor</text>
+	</string>
+	<string id="csky_heavy_outfit_description">
+		<text override="replace">Once standard issue for Clear Sky assault squads. The fate of the faction reminds stalkers that even the best gear cannot guarantee their safety inside the Zone. This suit can stop a pistol round and provides good protection against anomalies. It has a built-in artifact container.\n \n %c[255,1,255,255]Worn with the Sphere T1I helmet%c[default]\n</text>
+	</string>
+	<string id="svoboda_heavy_outfit_description">
+		<text override="replace">Freedom craftsmen adapted military body armor to provide a good balance of protection in combat and against anomalies. The armor plates and layers of Kevlar can stop more than just pistol rounds. The suit's fabric is treated with a compound called Sovereign to resist anomalous effects. Includes an artifact container.</text>
+	</string>
+	<string id="specops_outfit_description">
+		<text override="replace">Beryllium-coated PSZ-5 military body armor adapted for use in the Zone. Designed for assaults in areas with elevated radiation levels, it offers little protection in areas of intense anomalous activity. It has no artifact containers.\n \n %c[255,1,255,255]Worn with a steel helmet or the Sphere B12 helmet%c[default]\n</text>
+	</string>
+	<string id="military_outfit_description">
+		<text override="replace">Modern military armor for assaults in areas of anomalous activity. It combines a heavy PSZ-5a vest, protective coveralls and a pressure suit. It offers excellent protection against bullets and shrapnel while remaining comfortable and allowing almost complete freedom of movement. It has no artifact containers.\n \n %c[255,1,255,255]Worn with the Sphere B12 helmet%c[default]\n</text>
+	</string>
+	<string id="dolg_heavy_outfit_description">
+		<text override="replace">An early Duty suit based on PSZ-5a special forces armor adapted for use in the Zone. It can stop a rifle round, but is very bulky and offers little protection against anomalies. It can accommodate various auxiliary systems but has no provision for artifact containers.\n \n %c[255,1,255,255]Worn with the D-Sphere helmet%c[default]\n</text>
+	</string>
+	<string id="st_helm_protective_descr">
+		<text override="replace">A lightweight helmet with a sealed visor that protects the face from certain anomalous effects. The technology suggests it came from the same defense research institute as the SEVA suit, probably for use with military protective gear.</text>
+	</string>
+	<string id="st_helm_tactic">
+		<text override="replace">Sphere T1I helmet</text>
+	</string>
+	<string id="st_helm_tactic_descr">
+		<text override="replace">An unmarked tactical helmet. With the right electronics installed, it gives a squad leader a wealth of tactical information. It features a reinforced shell, multiple layers of Kevlar, a respirator and first-generation night vision.</text>
+	</string>
+	<string id="st_helm_battle">
+		<text override="replace">Sphere B12 helmet</text>
+	</string>
+	<string id="mp_military_outfit_description">
+		<text override="replace">Military body armor designed for assault operations. It offers excellent protection against full metal jacket rounds and shrapnel without restricting movement. Armor-piercing rounds can penetrate it.</text>
+	</string>
 </string_table>

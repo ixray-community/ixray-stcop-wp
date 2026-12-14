@@ -171,6 +171,19 @@
 		<text>Конечно, ты только платить не забывай, в 'долг' не чиню.\n \nСписок возможных починок:</text>
 	</string>
 
+	<string id="ixr_stsoc_repair_nothing">
+		<text>Чинить нечего.</text>
+	</string>
+	<string id="ixr_stsoc_repair_cancel">
+		<text>Я ещё подумаю.</text>
+	</string>
+	<string id="ixr_stsoc_repair_holster">
+		<text>Почини оружие в пистолетном слоте.</text>
+	</string>
+	<string id="ixr_stsoc_repair_holster_price">
+		<text>Стоимость починки оружия в пистолетном слоте:</text>
+	</string>
+
 <!--********************-->
 <!-- Repair dialogs end -->
 <!--********************-->

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="st_esc_quest_akm47">
+		<text override="replace">Captured AKM</text>
+	</string>
+	<string id="st_gar_quest_wpn_wincheaster1300">
+		<text override="replace">Bandit's Saiga</text>
+	</string>
+	<string id="st_gar_quest_wpn_wincheaster1300_descr">
+		<text override="replace">\n%c[255,1,255,255]•%c[default] Scopes: SUSAT, ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Sound moderator: Hexagon 12K\n \nSomeone has scratched a few crude figures into the barrel of this shotgun. Each one seems to stand for a dead stalker.</text>
+	</string>
+</string_table>

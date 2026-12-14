@@ -1550,4 +1550,25 @@
 		<string id="st_wpn_groza_m1_descr">
 		<text>\n%c[255,1,255,255]•%c[default] Прицелы ACOG, Aimpoint M68, Barska ES AC10632, EOTech, 1ПН23 "Сарацин", ПО4х34\n \n\n%c[255,1,255,255]•%c[default] Глушитель ПБС-4\n \n\n%c[255,1,255,255]•%c[default] Подствольный гранатомёт ГП-5\n \nГроза под калибр 5.45x39 в тактическом исполнении.</text>
 	</string>
+	<string id="st_wpn_ak74u_without_rail_descr">
+		<text>\n%c[255,1,255,255]•%c[default] Установка прицелов невозможна в связи с отсутствием крепления «ласточкин хвост»\n \n\n%c[255,1,255,255]•%c[default] Глушитель ПБС-4\n \nУкороченная модификация автомата АК-74, был разработан в конце 1970-х - начале 1980-х годов для вооружения экипажей боевых машин, авиатехники, расчётов орудий, а также десантников. Также он используется в МВД и охранных структурах благодаря своим небольшим размерам.</text>
+	</string>
+	<string id="st_wpn_mp443">
+		<text>МР-443 «Грач»</text>
+	</string>
+	<string id="st_wpn_mp443_descr">
+		<text>Российский самозарядный пистолет. Разработан коллективом конструкторов под руководством В. А. Ярыгина. Серийно выпускается Ижевским механическим заводом.</text>
+	</string>
+	<string id="st_wpn_colt1911_kimber">
+		<text>Kimber Desert Warrior</text>
+	</string>
+	<string id="st_wpn_colt1911_kimber_descr">
+		<text>Усовершенствованный Colt M1911A1 от компании Kimber.</text>
+	</string>
+	<string id="st_wpn_sig550_up2_descr">
+		<text>\n%c[255,1,255,255]•%c[default] Прицелы ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1ПН23 «Сарацин»\n \n\n%c[255,1,255,255]•%c[default] Подствольный гранатомёт M203\n \n\n%c[255,1,255,255]•%c[default] Глушитель AAC M4-2000\n \nТактический вариант винтовки SIG SG-550.</text>
+	</string>
+	<string id="st_wpn_sig550_m1_descr">
+		<text>\n%c[255,1,255,255]•%c[default] Прицелы ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1ПН23 «Сарацин»\n \n\n%c[255,1,255,255]•%c[default] Подствольный гранатомёт M203\n \n\n%c[255,1,255,255]•%c[default] Глушитель AAC M4-2000\n \nТактический вариант винтовки SIG SG-550.</text>
+	</string>
 </string_table>
