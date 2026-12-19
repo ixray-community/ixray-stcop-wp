@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="windows-1251" ?>
-<string_table>
-	<string id="bandit_brownrain_outfit_name">
-		<text>Bandit trench coat (brown)</text>
-	</string>
-	<string id="bandit_brownrain_outfit_description">
-		<text>A stylish leather trench coat favored by bandits, with armor sewn into the lining. It offers slightly more protection than a jacket, which still falls well short of what it takes to survive in the Zone.</text>
-	</string>
-</string_table>
