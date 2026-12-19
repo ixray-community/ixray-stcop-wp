@@ -1,0 +1,392 @@
+; Автоматический карабин производства США, компактный вариант автоматической винтовки М16
+;-(Ga2z)-----------------------------------------
+; калибр 										5.56x45 мм
+; длина ствола 									254 мм
+; магазин										30
+; вес с пустым магазином						2.43 кг
+; максимальная дальность стрельбы				-- м
+; эффективная дальность стрельбы				400 м
+; прицельная дальность							-- м
+; дульная скорость пули							838 м/с
+; темп стрельбы									750 в/м
+;---------------------------------------------------
+[wpn_car15]:identity_immunities,weapon_probability,default_weapon_params,wpn_car15_sounds
+GroupControlSection								= spawn_group
+$spawn											= "weapons\car15"
+$npc 											= on
+$prefetch										= 8
+scheduled										= off
+cform											= skeleton
+class											= WP_AK74
+description										= st_wpn_car15_descr
+
+scopes 											= ac10632,acog,aimpoint,eot,pn23
+parent_section  								= wpn_car15
+
+icons_texture									= ui\ui_icon_equipment_stcopwp
+
+ef_main_weapon_type								= 2
+ef_weapon_type									= 8
+
+inv_name 										= st_wpn_car15
+inv_name_short									= st_wpn_car15
+
+inv_grid_width									= 5
+inv_grid_height									= 2
+inv_grid_x										= 25
+inv_grid_y										= 18
+
+kill_msg_x										= 175
+kill_msg_y										= 0
+kill_msg_width									= 82
+kill_msg_height									= 28
+
+cost 											= 12000
+weapon_class									= assault_rifle
+inv_weight										= 2.43
+hud												= wpn_car15_hud
+visual											= dynamics\weapons\wpn_car15\wpn_car15.ogf
+
+ph_mass											= 3
+
+ammo_class		 								= ammo_5.56x45_ss190, ammo_5.56x45_ap	
+
+startup_ammo									= 90
+ammo_current									= 180
+ammo_elapsed									= 30
+ammo_limit										= 210
+ammo_mag_size									= 30
+
+fire_modes										= 1, -1
+
+grenade_class									= ammo_m209
+
+grenade_vel 									= 76
+launch_speed									= 76
+hand_dependence									= 1
+single_handed									= 0
+
+hit_power										= 0.24
+;hit_impulse									= 10
+hit_type										= fire_wound
+fire_distance									= 1000
+bullet_speed									= 838
+rpm												= 700				
+rpm_empty_click									= 200
+
+use_aim_bullet									= false
+time_to_aim										= 2.0
+
+misfire_probability								= 0.005
+misfire_start_condition							= 0.6
+misfire_end_condition							= 0.1
+misfire_start_prob	 							= 0.006	
+misfire_end_prob	 							= 0.072	
+condition_shot_dec								= 0.0004
+condition_queue_shot_dec						= 0.0005
+
+zoom_dof										= 0.5,1,180
+reload_dof										= 0,0.5,5,2
+
+fire_dispersion_base							= 0.26
+fire_dispersion_condition_factor				= 2
+control_inertion_factor							= 1.2f
+crosshair_inertion								= 5.25
+
+cam_return										= 0
+cam_relax_speed									= 5
+cam_relax_speed_ai								= 360
+cam_dispersion									= 0.3
+cam_dispersion_inc								= 0.15
+cam_dispersion_frac								= 0.7
+cam_max_angle									= 50
+cam_max_angle_horz								= 10
+cam_step_angle_horz								= 3
+
+zoom_cam_relax_speed							= 5
+zoom_cam_relax_speed_ai							= 360
+zoom_cam_dispersion								= 0.25
+zoom_cam_dispersion_inc							= 0.12
+zoom_cam_dispersion_frac						= 1
+zoom_cam_max_angle								= 50
+zoom_cam_max_angle_horz							= 10
+zoom_cam_step_angle_horz						= 2
+
+PDM_disp_base 									= 0.5
+PDM_disp_vel_factor 							= 2
+PDM_disp_accel_factor 							= 2
+PDM_disp_crouch	 								= 1
+PDM_disp_crouch_no_acc 							= 1
+
+min_radius										= 30
+max_radius										= 50
+
+holder_range_modifier							= 1
+holder_fov_modifier								= 1
+
+slot 			 								= 2
+animation_slot									= 2
+
+position                                		= -0.021, 0.0155, -0.012
+orientation                              		= 1.15, -6, 0
+
+fire_point                               		= -0.00034, 0.051, 0.59
+fire_point2                              		= 0, 0, 0
+
+flame_particles         						= weapons\generic_weapon05
+smoke_particles         						= weapons\generic_shoot_00
+grenade_flame_particles 						= weapons\generic_weapon01
+silencer_smoke_particles   						= weapons\generic_shoot_00
+
+shell_point             						= 0.12,0,0.07
+shell_dir               						= 0,0,0.4
+
+strap_bone0                              		= bip01_spine2
+strap_bone1                              		= bip01_spine1
+strap_position                           		= -0.164, -0.23, 0.095
+strap_orientation                        		= -10, -5, 10
+
+light_disabled									= false
+light_color										= 0.6,0.5,0.3
+light_range										= 5
+light_var_color									= 0.05
+light_var_range									= 0.1
+light_time										= 0.2
+
+scope_status									= 2
+silencer_status									= 2
+grenade_launcher_status							= 0
+
+zoom_enabled									= true
+zoom_rotate_time								= 0.2
+scope_zoom_factor								= 73.3
+
+scope_name										= acog
+scope_x 										= 90
+scope_y 										= 2
+
+grenade_launcher_name							= wpn_addon_grenade_launcher_m203
+grenade_launcher_x          					= 118
+grenade_launcher_y          					= 29
+
+silencer_name									= sil_556
+silencer_x										= 182
+silencer_y										= 13
+
+silencer_hit_power 								= 0.23
+silencer_hit_impulse	 						= 20
+silencer_fire_distance 							= 1000
+silencer_bullet_speed	 						= 800
+
+silencer_light_color							= 0.6,0.5,0.3
+silencer_light_range							= 0.01
+silencer_light_var_color						= 0.05
+silencer_light_var_range						= 0.5
+silencer_light_time								= 0.2
+
+[wpn_car15_hud]:hud_base
+zoom_hide_crosshair								= true
+attach_place_idx								= 0
+item_visual										= dynamics\weapons\wpn_car15\wpn_car15_hud.ogf
+
+hands_orientation                				= 0.028606, -0.151352, 0.051772
+hands_orientation_16x9           				= 0.028606, -0.151352, 0.051772
+
+hands_position                   				= 0.005983, 0.000284, 0.039973
+hands_position_16x9              				= 0.005983, 0.000284, 0.039973
+
+item_position                          		 	= 0,0,0
+item_orientation                       		 	= 0,0,0
+
+aim_hud_offset_pos			     			 	= 0.009500, -0.002500, 0.003000
+aim_hud_offset_rot			     			 	= 0.001000, 0.007298, -0.030000
+
+aim_hud_offset_pos_16x9         			 	= 0.009500, -0.002500, 0.003000
+aim_hud_offset_rot_16x9         			 	= 0.001000, 0.007298, -0.030000
+
+fire_bone                                		= muzzle
+fire_bone2                               		= wpn_body
+fire_point                       		 		= 0,0,0
+fire_point2                              		= 0,0,0
+
+;------------------------------------------------------------------------------------
+;DRAW
+anm_show                           				= car_draw, car_draw
+anm_show_empty                     				= car_draw, car_draw_empty
+anm_show_jammed                    				= car_draw, car_draw_jammed
+anm_show_jammed_empty              				= car_draw, car_draw_jammed_empty
+
+;------------------------------------------------------------------------------------
+;HIDE
+anm_hide                           				= car_hide, car_hide
+anm_hide_empty                     				= car_hide, car_hide_empty
+anm_hide_jammed                    				= car_hide, car_hide_jammed
+anm_hide_jammed_empty              				= car_hide, car_hide_jammed_empty
+
+;------------------------------------------------------------------------------------
+;IDLE
+anm_idle                           				= car_idle, idle
+anm_idle_empty                     				= car_idle, idle_empty
+anm_idle_jammed                    				= car_idle, idle_jammed
+anm_idle_empty_jammed              				= car_idle, idle_jammed_empty
+
+;------------------------------------------------------------------------------------
+;IDLE AIM
+anm_idle_aim                      				= car_idle_aim, idle
+anm_idle_aim_empty                 	  			= car_idle_aim, idle_empty
+anm_idle_aim_jammed             				= car_idle_aim, idle_jammed
+anm_idle_aim_empty_jammed        				= car_idle_aim, idle_jammed_empty
+
+;------------------------------------------------------------------------------------
+;WALK
+anm_idle_moving                    				= car_walk, idle, 0.7
+anm_idle_moving_empty             	 			= car_walk, idle_empty, 0.7
+anm_idle_moving_jammed          	    		= car_walk, idle_jammed, 0.7
+anm_idle_moving_jammed_empty   		    		= car_walk, idle_jammed_empty, 0.7
+
+;------------------------------------------------------------------------------------
+;WALK SLOW
+anm_idle_moving_slow                			= car_walk, idle, 0.5
+anm_idle_moving_slow_empty          			= car_walk, idle_empty, 0.5
+anm_idle_moving_slow_jammed         			= car_walk, idle_jammed, 0.5
+anm_idle_moving_slow_jammed_empty   			= car_walk, idle_jammed_empty, 0.5
+
+;------------------------------------------------------------------------------------
+;CROUCH
+anm_idle_moving_crouch                			= car_walk, idle, 0.3
+anm_idle_moving_crouch_empty          			= car_walk, idle_empty, 0.3
+anm_idle_moving_crouch_jammed         			= car_walk, idle_jammed, 0.3
+anm_idle_moving_crouch_jammed_empty   			= car_walk, idle_jammed_empty, 0.3
+
+;------------------------------------------------------------------------------------
+;CROUCH SLOW
+anm_idle_moving_slow_crouch             		= car_walk, idle, 0.2
+anm_idle_moving_slow_crouch_empty       		= car_walk, idle_empty, 0.2
+anm_idle_moving_slow_crouch_jammed           	= car_walk, idle_jammed, 0.2
+anm_idle_moving_slow_crouch_jammed_empty     	= car_walk, idle_jammed_empty, 0.2
+
+;------------------------------------------------------------------------------------
+;SPRINT
+
+anm_idle_sprint_start                         	= car_walk2sprint, idle
+anm_idle_sprint                        			= car_sprint, idle
+anm_idle_sprint_end                  			= car_sprint2walk, idle
+
+anm_idle_sprint_start_empty               		= car_walk2sprint, idle_empty
+anm_idle_sprint_empty                   		= car_sprint, idle_empty
+anm_idle_sprint_end_empty                  		= car_sprint2walk, idle_empty
+
+anm_idle_sprint_start_jammed                 	= car_walk2sprint, idle_jammed
+anm_idle_sprint_jammed                         	= car_sprint, idle_jammed
+anm_idle_sprint_end_jammed                  	= car_sprint2walk, idle_jammed
+
+;------------------------------------------------------------------------------------
+;RELOAD
+anm_reload                           			= car_reload, car_reload
+anm_reload_empty                    			= car_reload_empty, car_reload_empty
+
+;------------------------------------------------------------------------------------
+;RELOAD AIM
+anm_reload_aim                          		= car_reload_aim, car_reload_aim
+anm_reload_empty_aim                    		= car_reload_empty_aim, car_reload_empty_aim
+
+;------------------------------------------------------------------------------------
+;FIRE
+anm_shoot                     		 			= car_fire, car_fire
+anm_shoot_jammed                     			= car_fire_jammed, car_fire_jammed
+anm_shoot_last_jammed               			= car_fire_jammed, car_fire_jammed_empty
+anm_shoot_last                    				= car_fire_last, car_fire_last
+
+;------------------------------------------------------------------------------------
+;INSPECT
+anm_bore                           				= car_inspect, idle
+anm_bore_empty                     				= car_inspect, idle_empty
+anm_bore_jammed                   				= car_inspect, idle_jammed
+
+;------------------------------------------------------------------------------------
+;FIREMODE
+anm_firemode                         			= car_firemode, car_firemode
+anm_firemode_empty                   			= car_firemode, car_firemode_empty
+anm_firemode_jammed                  			= car_firemode, car_firemode_jammed
+anm_firemode_jammed_empty            			= car_firemode, car_firemode_jammed_empty
+
+;------------------------------------------------------------------------------------
+;UNJAM
+anm_reload_jammed                     			= car_unjam, car_unjam
+anm_reload_jammed_empty                			= car_unjam, car_unjam_empty
+
+anim_aim_start 									= aim_start_m4, 1, 1, 0.14, 0.15
+anim_aim_idle  									= aim_idle_m4, 1, 1, 0.2, 0.2
+anim_aim_end   									= aim_end_m4, 1, 1, 0.14, 0.15
+;-----------------------------------------------------------------------------
+; Аддоны
+;-----------------------------------------------------------------------------
+[wpn_car15_ac10632]:wpn_car15
+$spawn             								= "weapons\car15_ac10632"
+visual											= dynamics\weapons\wpn_car15\wpn_car15_barska.ogf
+hud												= wpn_car15_ac10632_hud
+
+scope_x											= 90
+scope_y											= -4
+
+[wpn_car15_ac10632_hud]:wpn_car15_hud
+item_visual            	 						= dynamics\weapons\wpn_car15\wpn_car15_barska_hud.ogf
+
+aim_hud_offset_pos			       				= 0.009700, -0.028700, -0.048000
+aim_hud_offset_rot			       				= 0.016000, 0.007000, -0.030000
+
+aim_hud_offset_pos_16x9          				= 0.009700, -0.028700, -0.048000
+aim_hud_offset_rot_16x9          				= 0.016000, 0.007000, -0.030000
+
+[wpn_car15_acog]:wpn_car15
+$spawn											= "weapons\car15_acog"
+hud												= wpn_car15_acog_hud
+
+scope_x 										= 82
+scope_y 										= -14
+
+[wpn_car15_acog_hud]:wpn_car15_hud
+aim_hud_offset_pos		        				= 0.009310, -0.019370, 0.050000
+aim_hud_offset_pos_16x9          				= 0.009310, -0.019370, 0.050000
+
+[wpn_car15_aimpoint]:wpn_car15
+$spawn             								= "weapons\lr300_aimpoint"
+visual											= dynamics\weapons\wpn_car15\wpn_car15_aimpoint.ogf
+hud												= wpn_car15_aimpoint_hud
+
+scope_x											= 92
+scope_y											= -18
+
+[wpn_car15_aimpoint_hud]:wpn_car15_hud
+item_visual            	 						= dynamics\weapons\wpn_car15\wpn_car15_aimpoint_hud.ogf
+
+aim_hud_offset_pos		         				= 0.009500, -0.031500, -0.069000
+aim_hud_offset_pos_16x9          				= 0.009500, -0.031500, -0.069000
+
+[wpn_car15_eot]:wpn_car15
+$spawn											= "weapons\car15_eot"
+visual											= dynamics\weapons\wpn_car15\wpn_car15_eot.ogf
+hud												= wpn_car15_eot_hud
+
+scope_x											= 88
+scope_y											= -12
+
+[wpn_car15_eot_hud]:wpn_car15_hud
+item_visual										= dynamics\weapons\wpn_car15\wpn_car15_eot_hud.ogf
+
+aim_hud_offset_pos		         				= 0.009500, -0.034200, -0.053000
+aim_hud_offset_pos_16x9          				= 0.009500, -0.034200, -0.053000
+
+[wpn_car15_pn23]:wpn_car15
+$spawn											= "weapons\car15_pn23"
+visual											= dynamics\weapons\wpn_car15\wpn_car15_pn23.ogf
+hud												= wpn_car15_pn23_hud
+
+scope_x											= 54
+scope_y											= -17
+
+[wpn_car15_pn23_hud]:wpn_car15_hud
+item_visual										= dynamics\weapons\wpn_car15\wpn_car15_pn23_hud.ogf
+
+aim_hud_offset_pos		        				= 0.009300, -0.040350, 0.031000
+aim_hud_offset_pos_16x9          				= 0.009300, -0.040350, 0.031000

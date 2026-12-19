@@ -1,0 +1,305 @@
+; Охотничье ружье ТОЗ-34 "Вертикалка"
+;-(TrickSR, Ga2z)-----------------------------------------
+; калибр 										12/70
+; длина ствола 									711 мм
+; магазин										2
+; вес с пустым магазином						3.2 кг
+; максимальная дальность стрельбы				-- м
+; эффективная дальность стрельбы				35-70 м для дроби / 50-100 м для пули
+; прицельная дальность							---
+; дульная скорость пули							424 м/с
+; темп стрельбы									---
+;---------------------------------------------------
+[wpn_toz34]:zero_immunities,weapon_probability,default_weapon_params,wpn_toz34_sounds
+GroupControlSection								= spawn_group
+$spawn											= "weapons\toz-34"
+$npc			 								= on
+$prefetch 		 								= 8
+scheduled										= off
+cform 											= skeleton
+class 											= WP_BM16
+description 									= st_wpn_toz34_descr
+	
+scopes 											= none
+parent_section  								= wpn_toz34
+
+3d_static_scale									= 0.95
+
+icons_texture									= ui\ui_icon_equipment_stcopwp
+
+ef_main_weapon_type								= 1
+ef_weapon_type									= 9
+	
+inv_name										= st_wpn_toz34
+inv_name_short 									= st_wpn_toz34
+	
+inv_grid_width									= 6
+inv_grid_height									= 2
+inv_grid_x										= 35
+inv_grid_y										= 36
+
+kill_msg_x 										= 127
+kill_msg_y 										= 82
+kill_msg_width 									= 97
+kill_msg_height									= 23
+	
+cost 											= 1200
+weapon_class									= shotgun
+inv_weight 										= 3.2
+hud 											= wpn_toz34_hud
+visual											= dynamics\weapons\wpn_toz34\wpn_toz34.ogf
+	
+ph_mass			 								= 3
+
+ammo_class		 								= ammo_12x70_buck, ammo_12x76_zhekan, ammo_12x76_dart
+
+startup_ammo 									= 10
+ammo_current									= 12
+ammo_elapsed		 							= 0
+ammo_limit										= 14
+ammo_mag_size 									= 2
+ammo_in_chamber									= false
+	
+fire_modes										= 1
+	
+tri_state_reload								= off
+	
+hand_dependence									= 1
+single_handed									= 0
+	
+hit_power 										= 0.8
+hit_impulse										= 35
+hit_type 										= fire_wound
+fire_distance									= 150
+bullet_speed 									= 424
+rpm												= 1000
+rpm_empty_click 								= 200
+	
+misfire_probability 							= 0.005
+misfire_start_condition							= 0.6
+misfire_end_condition							= 0.1
+misfire_start_prob	 							= 0.002
+misfire_end_prob	 							= 0.08
+condition_shot_dec								= 0.0045
+condition_queue_shot_dec						= 0.0045
+	
+zoom_dof										= 0.5,1,180
+reload_dof										= 0,0.5,5,3.2
+	
+fire_dispersion_base 							= 0.2
+fire_dispersion_condition_factor				= 2
+control_inertion_factor							= 1.4f
+crosshair_inertion								= 7.40
+	
+cam_return										= 1
+cam_relax_speed 								= 5
+cam_relax_speed_ai								= 360
+cam_dispersion									= 5
+cam_dispersion_inc								= 5
+cam_dispersion_frac								= 0.7
+cam_max_angle									= 10
+cam_max_angle_horz								= 10
+cam_step_angle_horz								= 1
+	
+zoom_cam_relax_speed 							= 5
+zoom_cam_relax_speed_ai							= 120.75
+zoom_cam_dispersion								= 3
+zoom_cam_dispersion_inc							= 3
+zoom_cam_dispersion_frac 						= 0.7
+zoom_cam_max_angle								= 10
+zoom_cam_max_angle_horz							= 10
+zoom_cam_step_angle_horz 						= 1
+	
+PDM_disp_base 									= 0.5
+PDM_disp_vel_factor 							= 2
+PDM_disp_accel_factor 							= 2
+PDM_disp_crouch	 								= 1
+PDM_disp_crouch_no_acc 							= 1
+	
+min_radius										= 30
+max_radius										= 50
+	
+holder_range_modifier							= 1.0
+holder_fov_modifier								= 1.0
+	
+slot 											= 2
+animation_slot									= 3
+
+position 										= -0.023,-0.128,0.082
+orientation 									= 0,36,0
+
+fire_point 										= 0,0.168,0.755
+fire_point2										= 0,0.168,0.755
+
+flame_particles         						= weapons\generic_weapon05
+smoke_particles         						= weapons\generic_shoot_00
+	
+shell_point										= 0,0.183,0.07
+	
+strap_position									= -0.26,-0.11,0.15
+strap_orientation 								= -15,-9,110
+strap_bone0										= bip01_spine2
+strap_bone1										= bip01_spine1
+	
+light_color		 								= 0.6,0.5,0.3
+light_range		 								= 6.0
+light_var_color		 							= 0.05
+light_var_range		 							= 0.5
+light_time 		 								= 0.2
+	
+scope_status									= 0
+silencer_status									= 0
+grenade_launcher_status							= 0
+	
+zoom_enabled									= true
+zoom_rotate_time								= 0.2
+scope_zoom_factor								= 73.3
+	
+[wpn_toz34_hud]:hud_base
+zoom_hide_crosshair								= true
+attach_place_idx								= 0
+item_visual               						= dynamics\weapons\wpn_toz34\wpn_toz34_hud.ogf
+	
+hands_orientation                        		= 0,0,0
+hands_orientation_16x9                   		= 0,0,0
+	
+hands_position					   				= 0.007100,0.045275,-0.113899
+hands_position_16x9				   				= 0.007100,0.045275,-0.113899
+	
+item_orientation                       			= 0,0,0
+item_position                             		= 0,0,0
+	
+aim_hud_offset_pos		         				= -0.007000, 0.011500, 0.063000
+aim_hud_offset_rot		         				= 0.000200, 0.000225, 0
+
+aim_hud_offset_pos_16x9          				= -0.007000, 0.011500, 0.063000
+aim_hud_offset_rot_16x9          				= 0.000200, 0.000225, 0
+
+shell_bone                      				= wpn_body
+shell_dir                      					= 0,1,0
+shell_point                      				= 0,0,0
+	
+fire_bone                             			= wpn_body
+fire_point                             			= 0,0.0077,0.510401
+	
+disable_bore									= true
+	
+anm_hide	                          			= toz34_iwp_holster
+anm_hide_0                            			= toz34_iwp_holster
+anm_hide_1                             			= toz34_iwp_holster
+anm_hide_2                               		= toz34_iwp_holster
+anm_idle	                              		= toz34_iwp_idle
+anm_idle_0                                		= toz34_iwp_idle
+anm_idle_1                                		= toz34_iwp_idle
+anm_idle_2                               		= toz34_iwp_idle
+anm_idle_aim	                           		= toz34_iwp_idle_aim
+anm_idle_aim_0                            		= toz34_iwp_idle_aim
+anm_idle_aim_1                           		= toz34_iwp_idle_aim
+anm_idle_aim_2                           		= toz34_iwp_idle_aim
+anm_idle_aim_moving		                   		= toz34_iwp_moving_aim
+anm_idle_aim_moving_0                    		= toz34_iwp_moving_aim
+anm_idle_aim_moving_1                   		= toz34_iwp_moving_aim
+anm_idle_aim_moving_2                   		= toz34_iwp_moving_aim
+anm_idle_aim_moving_slow	               		= toz34_iwp_moving_aim,, 0.8
+anm_idle_aim_moving_slow_0                		= toz34_iwp_moving_aim,, 0.8
+anm_idle_aim_moving_slow_1               		= toz34_iwp_moving_aim,, 0.8
+anm_idle_aim_moving_slow_2               		= toz34_iwp_moving_aim,, 0.8
+anm_idle_aim_moving_crouch	             		= toz34_iwp_moving_aim,, 0.6
+anm_idle_aim_moving_crouch_0             		= toz34_iwp_moving_aim,, 0.6
+anm_idle_aim_moving_crouch_1              		= toz34_iwp_moving_aim,, 0.6
+anm_idle_aim_moving_crouch_2             		= toz34_iwp_moving_aim,, 0.6
+anm_idle_aim_moving_slow_crouch	         		= toz34_iwp_moving_aim,, 0.4
+anm_idle_aim_moving_slow_crouch_0         		= toz34_iwp_moving_aim,, 0.4
+anm_idle_aim_moving_slow_crouch_1        		= toz34_iwp_moving_aim,, 0.4
+anm_idle_aim_moving_slow_crouch_2         		= toz34_iwp_moving_aim,, 0.4
+anm_idle_moving		                       		= toz34_iwp_moving
+anm_idle_moving_0                        		= toz34_iwp_moving
+anm_idle_moving_1                          		= toz34_iwp_moving
+anm_idle_moving_2                         		= toz34_iwp_moving
+anm_idle_moving_slow	                 		= toz34_iwp_moving_slow
+anm_idle_moving_slow_0                  		= toz34_iwp_moving_slow
+anm_idle_moving_slow_1	                 		= toz34_iwp_moving_slow
+anm_idle_moving_slow_2	                 		= toz34_iwp_moving_slow
+anm_idle_moving_crouch		               		= toz34_iwp_crouch
+anm_idle_moving_crouch_0                 		= toz34_iwp_crouch
+anm_idle_moving_crouch_1                 		= toz34_iwp_crouch
+anm_idle_moving_crouch_2                		= toz34_iwp_crouch
+anm_idle_moving_slow_crouch	            		= toz34_iwp_crouch,, 0.8
+anm_idle_moving_slow_crouch_0            		= toz34_iwp_crouch,, 0.8
+anm_idle_moving_slow_crouch_1           		= toz34_iwp_crouch,, 0.8
+anm_idle_moving_slow_crouch_2             		= toz34_iwp_crouch,, 0.8
+anm_reload_jammed_1                				= toz34_iwp_misfire, misfire_empty
+anm_reload_jammed_2                  			= toz34_iwp_misfire, misfire
+anm_reload_1                              		= toz34_iwp_reload, reload
+anm_reload_2                            		= toz34_iwp_reload_empty, reload_empty
+anm_shoot                               		= toz34_iwp_shoot
+anm_shoot_1                               		= toz34_iwp_shoot_last
+anm_shoot_2                                		= toz34_iwp_shoot
+anm_shoot_aim				   					= toz34_iwp_shoot_aim
+anm_shoot_aim_0				   					= toz34_iwp_shoot_aim
+anm_shoot_aim_1				   					= toz34_iwp_shoot_aim
+anm_shoot_aim_2				   					= toz34_iwp_shoot_aim
+anm_show                                		= toz34_iwp_draw
+anm_show_0                                		= toz34_iwp_draw
+anm_show_1                             			= toz34_iwp_draw
+anm_show_2                             			= toz34_iwp_draw
+	
+anm_idle_sprint_start_2         				= toz34_iwp_sprint_start
+anm_idle_sprint_2         				 		= toz34_iwp_sprint
+anm_idle_sprint_end_2         					= toz34_iwp_sprint_end
+	
+anm_idle_sprint_start_1         				= toz34_iwp_sprint_start
+anm_idle_sprint_1         				 		= toz34_iwp_sprint
+anm_idle_sprint_end_1         					= toz34_iwp_sprint_end
+	
+anm_idle_sprint_start_0         				= toz34_iwp_sprint_start
+anm_idle_sprint_0         						= toz34_iwp_sprint
+anm_idle_sprint_end_0         					= toz34_iwp_sprint_end
+	
+anm_idle_sprint_start	        				= toz34_iwp_sprint_start
+anm_idle_sprint	       							= toz34_iwp_sprint
+anm_idle_sprint_end	        					= toz34_iwp_sprint_end
+	
+anim_aim_start 									= aim_start_toz34, 1, 1, 0.14, 0.15
+anim_aim_idle  									= aim_idle_toz34, 1, 1, 0.2, 0.2
+anim_aim_end   									= aim_end_toz34, 1, 1, 0.14, 0.15
+;-----------------------------------------------------------------------------
+; Особые
+;-----------------------------------------------------------------------------
+[wpn_toz34_obrez]:wpn_toz34
+$spawn					 						= "weapons\toz-34_obrez"
+description 									= st_wpn_toz34_obrez_descr
+visual											= dynamics\weapons\wpn_toz34\wpn_toz34_obrez.ogf
+hud 											= wpn_toz34_obrez_hud
+	
+scopes 											= none
+parent_section  								= wpn_toz34_obrez
+	
+inv_name										= st_wpn_toz34_obrez
+inv_name_short 									= st_wpn_toz34_obrez
+	
+inv_grid_width									= 3
+inv_grid_height									= 1
+inv_grid_x										= 5
+inv_grid_y										= 11
+
+cost 											= 300
+inv_weight 										= 2.2
+	
+hit_power 										= 0.85
+fire_distance									= 100
+	
+fire_point 										= 0,0.168,0.48
+fire_point2										= 0,0.168,0.48
+	
+fire_dispersion_base 							= 0.45
+fire_dispersion_condition_factor				= 3
+control_inertion_factor							= 1.1f
+crosshair_inertion								= 5
+	
+zoom_rotate_time								= 0.15
+	
+[wpn_toz34_obrez_hud]:wpn_toz34_hud	
+item_visual               						= dynamics\weapons\wpn_toz34\wpn_toz34_obrez_hud.ogf
+
+fire_point                               		= 0, 0, -0.38
