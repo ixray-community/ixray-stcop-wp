@@ -1462,6 +1462,13 @@
 	<string id="st_wpn_ak74_m1_descr">
 		<text>\n%c[255,1,255,255]Х%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]Х%c[default] Underbarrel grenade launcher: GP-25\n \nThis is a modernized version of the AKS-74. A new automatic mechanism design has increased the rate of fire by one hundred rounds per minute without compromising accuracy. It features a high-capacity 45-round magazine, and the stock, pistol grip, and muzzle brake have been replaced.</text>
 	</string>
+<!-- Ѕольшой Ѕэн -->
+	<string id="st_wpn_eagle_m1">
+		<text>Big Ben</text>
+	</string>
+	<string id="st_wpn_eagle_m1_descr">
+		<text>A true pocket cannon-large, heavy, and possessing immense stopping power. It comes equipped with a compensator and a red-dot sight.</text>
+	</string>
 <!-- MP-5 M1 -->
 		<string id="st_wpn_mp5_m1_descr">
 		<text>\n%c[255,1,255,255]Х%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]Х%c[default] Suppressor: GEMTECH Tundra-SV 9mm\n \nA modified version of the MP5 submachine gun. One of its features is an increased bullet velocity. It uses 9x19mm caliber ammunition.</text>
