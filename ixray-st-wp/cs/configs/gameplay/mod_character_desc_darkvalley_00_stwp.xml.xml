@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<xml>
+	<specific_character id="val_freedom_leader">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_dvl10 \n
+      ammo_7.62x51_fmj = 5 \n
+      wpn_beretta \n
+      ammo_9x19_fmj = 2 \n
+      grenade_f1 = 3 \n
+      hand_radio \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_comendant">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_hk416 \n
+      ammo_5.56x45_ss190 = 5 \n
+      wpn_glock \n
+      ammo_9x19_fmj = 5 \n
+      grenade_f1 = 10 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_fixer">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_m3super90 \n
+      ammo_12x76_dart = 1 \n
+      ammo_12x76_zhekan = 2\n
+      wpn_desert_eagle \n
+      ammo_50ae = 1 \n
+      grenade_f1 = 3 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_barmen">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_cz75 \n
+      ammo_9x19_fmj = 5 \n
+      wpn_fal \n
+      ammo_7.62x51_ap = 1\n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_blockpost_guard_leader_north">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_ace52 \n
+      ammo_7.62x51_ap = 1 \n
+      wpn_glock \n
+      ammo_9x19_fmj = 1 \n
+      grenade_f1 = 2 \n
+      hand_radio \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_blockpost_guard_leader_south">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_lr300 \n
+      ammo_5.56x45_ap = 1 \n
+      wpn_cz75 \n
+      ammo_9x19_fmj = 1 \n
+      grenade_f1 = 2 \n
+      hand_radio \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_blockpost_guard">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_lr300 \n
+      ammo_5.56x45_ap = 3 \n
+      wpn_hpsa \n
+      ammo_9x19_fmj = 5 \n
+      grenade_f1 = 1 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_deadblockpost_guard">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_p90 \n
+      ammo_5.7x28_fmj = 1 \n
+      wpn_fn57 \n
+      grenade_f1 = 1 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_deadblockpost_guard_pda">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_famas_f1 = 1, scope \n
+      ammo_5.56x45_ss190 = 5 \n
+      wpn_hpsa \n
+      ammo_9x19_fmj = 5 \n
+      grenade_rgd5 = 1 \n
+      device_pda_freedom \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_base_sniper">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_sr25 \n
+      ammo_7.62x51_fmj = 5 \n
+      wpn_cz75 \n
+      ammo_9x19_fmj = 5 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_killer_sniper">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_m4 = 1, scope, silencer \n
+      ammo_5.56x45_ap = 2 \n
+      wpn_beretta \n
+      ammo_9x19_fmj = 1 \n
+      grenade_f1 = 1 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_attack">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_galil \n
+      ammo_5.56x45_ss190 = 5 \n
+      wpn_hpsa \n
+      ammo_9x19_fmj = 5 \n
+      grenade_f1 = 2 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_freedom_attack_commander">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_sig552 = 1, scope, silencer \n
+      ammo_5.56x45_ss190 = 2 \n
+      wpn_colt1911 \n
+      ammo_11.43x23_fmj = 2 \n
+      grenade_f1 = 1 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_killer">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_ak74m = 1, scope \n
+      ammo_5.45x39_ap = 1 \n
+      wpn_glock \n
+      ammo_9x19_fmj = 2 \n
+      grenade_f1 = 1 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_bandit_spy">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_akm \n
+      ammo_7.62x39_fmj = 5 \n
+      wpn_hpsa \n
+      ammo_9x19_fmj = 5 \n
+      grenade_rgd5 = 3 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_bandit_spy_pda">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_saiga \n
+      ammo_12x76_zhekan = 5 \n
+      wpn_colt1911 \n
+      ammo_11.43x23_fmj = 5 \n
+      grenade_rgd5 = 3 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"      
+    </supplies>
+	</specific_character>
+	<specific_character id="val_default_freedom_sniper_default">
+		<supplies override="replace">
+      [spawn] \n
+      device_torch \n
+      wpn_mk14 = 1, scope \n
+      ammo_7.62x51_fmj = 1 \n
+      wpn_fn57 = 1 \n
+      ammo_5.7x28_fmj = 1 \n
+      grenade_rgd5 = 1 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+	</specific_character>
+</xml>
