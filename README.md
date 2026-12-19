@@ -27,6 +27,7 @@ Link to the current __IX-Ray__ [release](https://github.com/ixray-team/ixray-1.6
 - `St4lker0k765`
 - `zovchernobyl`
 - `MSR`
+- `Alximest`
 
 ## License
 
@@ -61,6 +62,7 @@ Link to the current __IX-Ray__ [release](https://github.com/ixray-team/ixray-1.6
 - `St4lker0k765`
 - `zovchernobyl`
 - `MSR`
+- `Alximest`
 
 ## Лицензия
 
