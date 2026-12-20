@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="bandit_brownrain_outfit_name">
+		<text>Bandit's Cloak (brown)</text>
+	</string>
+	<string id="bandit_brownrain_outfit_description">
+		<text>A stylish, thuggish leather trench coat with integrated armor plating. It offers slightly better protection against hazards than a standard jacket-though, in the harsh conditions of the Zone, it remains woefully inadequate.</text>
+	</string>
+</string_table>
