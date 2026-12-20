@@ -1,1 +1,3 @@
+name: ixray-stwp-pattern-cs
 platform: cs
+depends: [ixray-stwp-based, ixray-stwp-cs]

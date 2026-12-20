@@ -37,7 +37,7 @@
 			kolbasa = 1 \n
 			conserva = 2 \n
     </supplies>
-
+  </specific_character>
   <specific_character id="sim_default_bandit_0_default_0" team_default="1">
     <supplies override="replace">
       #include "gameplay\loadouts\bandit\tier_1.ltx"

@@ -527,14 +527,14 @@
 		<text>HK21E</text>
 	</string>
 	<string id="st_wpn_hk21e_descr">
-		<text>\n%c[255,1,255,255]•%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Suppressor: AAC 762 SDN-6\n \nThe HK21 is a German 7.62 mm general-purpose machine gun, developed in 1961 by small arms manufacturer Heckler & Koch and based on the G3 battle rifle. The weapon is in use with the armed forces of several Asian, African and Latin American countries. The E model is a thoroughly revised variant aimed to improve the reliability, efficiency and service life of the weapon.</text>
+		<text>\n%c[255,1,255,255]•%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Suppressor: AAC 762 SDN-6\n \nThe HK21 is a German 7.62 mm general-purpose machine gun, developed in 1961 by small arms manufacturer Heckler &amp; Koch and based on the G3 battle rifle. The weapon is in use with the armed forces of several Asian, African and Latin American countries. The E model is a thoroughly revised variant aimed to improve the reliability, efficiency and service life of the weapon.</text>
 	</string>
 <!-- HK G36C -->
 	<string id="st_wpn_g36c">
 		<text>HK G36C</text>
 	</string>
 	<string id="st_wpn_g36c_descr">
-		<text>\n%c[255,1,255,255]•%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Suppressor: AAC M4-2000\n \nAn extremely compact variant of the German G36 rifle. The rifle was developed in 1996 by the German arms company Heckler & Koch.</text>
+		<text>\n%c[255,1,255,255]•%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Suppressor: AAC M4-2000\n \nAn extremely compact variant of the German G36 rifle. The rifle was developed in 1996 by the German arms company Heckler &amp; Koch.</text>
 	</string>
 <!-- HK G36K -->
 	<string id="st_wpn_g36k">
@@ -548,7 +548,7 @@
 		<text>HK-416</text>
 	</string>
 	<string id="st_wpn_hk416_descr">
-		<text>\n%c[255,1,255,255]•%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Underbarrel grenade launcher: M203\n \n\n%c[255,1,255,255]•%c[default] Suppressor: AAC M4-2000\n \nThe HK416 is an assault rifle created by the German firm Heckler & Koch based on the M4 carbine. Initially the new weapon was intended to be a drop-in upper receiver replacement for any M4 or M16 lower receiver, however fully complete rifles were later produced as well. The name HK416 symbolizes its lineage from the M4 and M16.</text>
+		<text>\n%c[255,1,255,255]•%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Underbarrel grenade launcher: M203\n \n\n%c[255,1,255,255]•%c[default] Suppressor: AAC M4-2000\n \nThe HK416 is an assault rifle created by the German firm Heckler &amp; Koch based on the M4 carbine. Initially the new weapon was intended to be a drop-in upper receiver replacement for any M4 or M16 lower receiver, however fully complete rifles were later produced as well. The name HK416 symbolizes its lineage from the M4 and M16.</text>
 	</string>
 <!-- KAC PDW -->
 	<string id="st_wpn_kac">
@@ -714,7 +714,7 @@
 		<text>UMP45</text>
 	</string>
 	<string id="st_wpn_ump45_descr">
-		<text>\n%c[255,1,255,255]•%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Suppressor: .45ACP\n \nThe HK UMP (German: Universale Maschinenpistole — Universal Submachine Gun) is a submachine gun developed by the German company Heckler & Koch in the 1990s as a complement to the HK MP5 submachine gun family.</text>
+		<text>\n%c[255,1,255,255]•%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Suppressor: .45ACP\n \nThe HK UMP (German: Universale Maschinenpistole — Universal Submachine Gun) is a submachine gun developed by the German company Heckler &amp; Koch in the 1990s as a complement to the HK MP5 submachine gun family.</text>
 	</string>
 <!-- IMI Uzi -->
 	<string id="st_wpn_uzi">
@@ -764,7 +764,7 @@
 		<text>OTs-02 "Kiparis"</text>
 	</string>
 	<string id="st_wpn_kiparis_descr">
-		<text>\n%c[255,1,255,255]•%c[default] DTK Rotor-43\n \nThis submachine gun was developed in 1972 on commission from the Soviet Ministry of Defense (R&D program "Kustarnik") by designers of TsKIB SOO in Tula: N. M. Afanasyev, D. P. Pleshkov, and N. V. Trukhachev. The layout of the Czechoslovak Scorpion Vz.61 submachine gun of 1961 was used as the basis.</text>
+		<text>\n%c[255,1,255,255]•%c[default] DTK Rotor-43\n \nThis submachine gun was developed in 1972 on commission from the Soviet Ministry of Defense (R&amp;D program "Kustarnik") by designers of TsKIB SOO in Tula: N. M. Afanasyev, D. P. Pleshkov, and N. V. Trukhachev. The layout of the Czechoslovak Scorpion Vz.61 submachine gun of 1961 was used as the basis.</text>
 	</string>
 <!-- KRISS Vector -->
 		<string id="st_wpn_kriss_vector">
@@ -1316,14 +1316,14 @@
 		<text>M320</text>
 	</string>
 	<string id="st_grenade_launcher_m320_descr">
-		<text>\n%c[255,1,255,255]•%c[default] M397A1 grenade round\n \nThe M320 underbarrel grenade launcher was created to replace the M203. The Picatinny Arsenal held a competition for a new 40mm underbarrel grenade launcher, which was won by Heckler & Koch in early 2006. The M320 was developed on the basis of the Heckler & Koch AG36, though the two are not fully identical. Production began in November 2008. The launcher was officially presented in July 2009 at Fort Bragg, North Carolina, by the 1st Brigade of the 82nd Airborne Division.</text>
+		<text>\n%c[255,1,255,255]•%c[default] M397A1 grenade round\n \nThe M320 underbarrel grenade launcher was created to replace the M203. The Picatinny Arsenal held a competition for a new 40mm underbarrel grenade launcher, which was won by Heckler &amp; Koch in early 2006. The M320 was developed on the basis of the Heckler &amp; Koch AG36, though the two are not fully identical. Production began in November 2008. The launcher was officially presented in July 2009 at Fort Bragg, North Carolina, by the 1st Brigade of the 82nd Airborne Division.</text>
 	</string>
 <!-- AG36 -->
 	<string id="st_grenade_launcher_ag36">
 		<text>AG36</text>
 	</string>
 	<string id="st_grenade_launcher_ag36_descr">
-		<text>\n%c[255,1,255,255]•%c[default] M397A1 grenade round\n \nAn underbarrel grenade launcher developed by the German arms manufacturer Heckler & Koch to replace the HK 79. Its primary platform is the HK G36 rifle.</text>
+		<text>\n%c[255,1,255,255]•%c[default] M397A1 grenade round\n \nAn underbarrel grenade launcher developed by the German arms manufacturer Heckler &amp; Koch to replace the HK 79. Its primary platform is the HK G36 rifle.</text>
 	</string>
 <!-- L123A2 UGL -->
 	<string id="st_grenade_launcher_l123a2">
@@ -1365,7 +1365,7 @@
 		<text>PMM</text>
 	</string>
 	<string id="st_wpn_pmm_descr">
-		<text>The 9mm modernized Makarov pistol PMM (GRAU index — 56-A-125M) is a Russian pistol developed in the early 1990s under the "Grach" R&D program. It participated in the competition for a new military pistol under the designation "Grach-3."</text>
+		<text>The 9mm modernized Makarov pistol PMM (GRAU index — 56-A-125M) is a Russian pistol developed in the early 1990s under the "Grach" R&amp;D program. It participated in the competition for a new military pistol under the designation "Grach-3."</text>
 	</string>
 <!-- 7.92õ57 -->
 	<string id="ammo-7.92x57-fmj">
@@ -1502,11 +1502,24 @@
 		<text>\n%c[255,1,255,255]•%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Sound moderator: Hexagon 12K\n \nThe Saiga-12K is a shortened semi-automatic shotgun—a "smoothbore carbine." This variant is equipped with tactical modules, a Picatinny rail, and a 10-round magazine.</text>
 	</string>
 <!-- SIG SG-550 Ñòðåëêà -->
+	<string id="st_wpn_sig550_m1">
+		<text>Assault SIG SG-550</text>
+	</string>
 	<string id="st_wpn_sig550_m1_descr">
 		<text>\n%c[255,1,255,255]•%c[default] Scopes: ACOG, Aimpoint CompM4s, Barska ES AC10632, EOTech, 1PN23 "Saracen"\n \n\n%c[255,1,255,255]•%c[default] Underbarrel grenade launcher: M203\n \n\n%c[255,1,255,255]•%c[default] Suppressor: AAC M4-2000\n \nA tactical variant of the SIG SG-550 rifle.</text>
 	</string>
 <!-- ÂÑÑ Âèíòîðåç M1 -->
+	<string id="st_wpn_vintorez_m1">
+		<text>Modified «Vintorez»</text>
+	</string>
 	<string id="st_wpn_vintorez_m1_descr">
 		<text>\n%c[255,1,255,255]•%c[default] Scopes: Kobra EKP-8-02, Kobra EKP-1S-03, 1P78 "Kashtan", 1PN93-1, PSO-1M2-01, OKP-7\n \nThe VSS (Vintovka Snayperskaya Spetsialnaya — Special Sniper Rifle, developed under the "Vintorez" project, a name that has remained in common use) is a suppressed sniper rifle. It was created at TsNII "Tochmash" in Klimovsk in the early 1980s under the leadership of Pyotr Ivanovich Serdyukov. Intended to arm special operations units. Several additional modules are available.</text>
+	</string>
+<!-- ÐÃ-6 M209 -->
+	<string id="st_wpn_rg6_m1">
+		<text>RG-6 M209</text>
+	</string>
+	<string id="st_wpn_rg6_m1_descr">
+		<text>A modification of the RG-6. This model is adapted to fire Western-style grenades.</text>
 	</string>
 </string_table>

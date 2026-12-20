@@ -1,1 +1,3 @@
+name: ixray-stwp-pattern-soc
 platform: soc
+depends: [ixray-stwp-based, ixray-stwp-soc]
