@@ -1,3 +1,0 @@
-name: ixray-stwp-cop-soc
-platform: [cop, soc]
-depends: ixray-stcop-wp-3.8-based
