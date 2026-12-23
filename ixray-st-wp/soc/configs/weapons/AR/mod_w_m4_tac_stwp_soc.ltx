@@ -1,4 +1,39 @@
-![wpn_m4_tac]
+![wpn_lr300_m1]:wpn_m4_tac
+parent_section  								= wpn_lr300_m1
+description										= st_wpn_m4_sai_descr
+
 icons_texture									= ui\ui_icon_equipment_stsocwp
 
+inv_name 										= st_wpn_m4_sai
+inv_name_short									= st_wpn_m4_sai
+
+inv_grid_width									= 5
+inv_grid_height									= 2
+
 cost 											= 15000
+
+scope_status									= 2
+silencer_status									= 0
+grenade_launcher_status							= 0
+;-----------------------------------------------------------------------------
+; Addons
+;-----------------------------------------------------------------------------
+[wpn_lr300_m1_ac10632]:wpn_m4_tac_ac10632
+$spawn											= "weapons\lr300_m1_ac10632"
+hud												= wpn_m4_tac_ac10632_hud
+
+[wpn_lr300_m1_acog]:wpn_m4_tac_acog
+$spawn											= "weapons\lr300_m1_acog"
+hud												= wpn_m4_tac_acog_hud
+
+[wpn_lr300_m1_aimpoint]:wpn_m4_tac_aimpoint
+$spawn											= "weapons\lr300_m1_aimpoint"
+hud												= wpn_m4_tac_aimpoint_hud
+
+[wpn_lr300_m1_eot]:wpn_m4_tac_eot
+$spawn											= "weapons\lr300_m1_eot"
+hud												= wpn_m4_tac_eot_hud
+
+[wpn_lr300_m1_pn23]:wpn_m4_tac_pn23
+$spawn											= "weapons\lr300_m1_pn23"
+hud												= wpn_m4_tac_pn23_hud
